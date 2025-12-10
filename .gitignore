@@ -1,0 +1,47 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.so
+*.ipynb_checkpoints/
+
+# Virtual environment
+venv*/
+.env/
+env/
+AqaDanialVenv/
+
+# Cache & logs
+*.log
+*.tmp
+*.cache/
+*.pt
+*.bin
+*.ckpt
+
+# HuggingFace or Unsloth cache
+unsloth_compiled_cache/
+qwen2.5-3b-cache/
+grpo_trainer_lora_model/
+Qwen2.5-1.5B-Instruct/
+Qwen2.5-3B/
+# VS Code
+.vscode/
+
+# Output folders
+results/
+models/
+results-BoN/
+output*
+
+# data
+data/accepted*
+data/combined*
+data/records*
+data/papers*
+create_dataset.ipynb
+tmp*
+data/*.ipynb
+data/removed*
+
+
+*.safetensors
